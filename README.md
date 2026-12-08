@@ -4,7 +4,7 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**21** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**22** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -28,6 +28,7 @@
 | [**plump-rust**](https://github.com/jeffersongoncalves/plump-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/plump-rust/total?style=flat-square) | ⭐ 1 |
 | [**repos-rust**](https://github.com/jeffersongoncalves/repos-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/repos-rust/total?style=flat-square) | — |
 | [**screentest-rust**](https://github.com/jeffersongoncalves/screentest-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/screentest-rust/total?style=flat-square) | — |
+| [**secure-lock-rust**](https://github.com/jeffersongoncalves/secure-lock-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/secure-lock-rust/total?style=flat-square) | — |
 | [**svg2png-rust**](https://github.com/jeffersongoncalves/svg2png-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/svg2png-rust/total?style=flat-square) | ⭐ 1 |
 
 ---
