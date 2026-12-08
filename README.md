@@ -4,7 +4,7 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**15** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**16** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -17,6 +17,7 @@
 | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 1 |
 | [**kv-rust**](https://github.com/jeffersongoncalves/kv-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/kv-rust/total?style=flat-square) | ⭐ 1 |
 | [**laravel-package-rust**](https://github.com/jeffersongoncalves/laravel-package-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/laravel-package-rust/total?style=flat-square) | ⭐ 1 |
+| [**laravel-zero-cli-rust**](https://github.com/jeffersongoncalves/laravel-zero-cli-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/laravel-zero-cli-rust/total?style=flat-square) | — |
 | [**obsidian-notes-rust**](https://github.com/jeffersongoncalves/obsidian-notes-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/obsidian-notes-rust/total?style=flat-square) | ⭐ 1 |
 | [**packagist-rust**](https://github.com/jeffersongoncalves/packagist-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/packagist-rust/total?style=flat-square) | ⭐ 1 |
 | [**pdf-merge-rust**](https://github.com/jeffersongoncalves/pdf-merge-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/pdf-merge-rust/total?style=flat-square) | ⭐ 1 |
