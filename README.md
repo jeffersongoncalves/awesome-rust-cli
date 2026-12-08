@@ -4,10 +4,11 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**4** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**5** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
+| [**filakit-rust**](https://github.com/jeffersongoncalves/filakit-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filakit-rust/total?style=flat-square) | — |
 | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 1 |
 | [**pdf-merge-rust**](https://github.com/jeffersongoncalves/pdf-merge-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/pdf-merge-rust/total?style=flat-square) | — |
 | [**plump-rust**](https://github.com/jeffersongoncalves/plump-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/plump-rust/total?style=flat-square) | — |
