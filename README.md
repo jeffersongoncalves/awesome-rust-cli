@@ -4,11 +4,12 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**16** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**17** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**banners-rust**](https://github.com/jeffersongoncalves/banners-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/banners-rust/total?style=flat-square) | ⭐ 1 |
+| [**bb-rust**](https://github.com/jeffersongoncalves/bb-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/bb-rust/total?style=flat-square) | — |
 | [**context7-rust**](https://github.com/jeffersongoncalves/context7-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/context7-rust/total?style=flat-square) | ⭐ 0 |
 | [**db-rust**](https://github.com/jeffersongoncalves/db-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/db-rust/total?style=flat-square) | — |
 | [**deps-rust**](https://github.com/jeffersongoncalves/deps-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/deps-rust/total?style=flat-square) | ⭐ 1 |
