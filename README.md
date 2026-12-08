@@ -4,7 +4,7 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**8** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**9** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -13,6 +13,7 @@
 | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 1 |
 | [**laravel-package-rust**](https://github.com/jeffersongoncalves/laravel-package-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/laravel-package-rust/total?style=flat-square) | ⭐ 1 |
 | [**obsidian-notes-rust**](https://github.com/jeffersongoncalves/obsidian-notes-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/obsidian-notes-rust/total?style=flat-square) | ⭐ 1 |
+| [**packagist-rust**](https://github.com/jeffersongoncalves/packagist-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/packagist-rust/total?style=flat-square) | — |
 | [**pdf-merge-rust**](https://github.com/jeffersongoncalves/pdf-merge-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/pdf-merge-rust/total?style=flat-square) | ⭐ 1 |
 | [**plump-rust**](https://github.com/jeffersongoncalves/plump-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/plump-rust/total?style=flat-square) | ⭐ 1 |
 | [**svg2png-rust**](https://github.com/jeffersongoncalves/svg2png-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/svg2png-rust/total?style=flat-square) | ⭐ 1 |
