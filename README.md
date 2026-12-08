@@ -8,7 +8,7 @@
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | — |
+| [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 1 |
 
 ---
 
