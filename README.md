@@ -4,11 +4,12 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**11** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**12** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**banners-rust**](https://github.com/jeffersongoncalves/banners-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/banners-rust/total?style=flat-square) | — |
+| [**deps-rust**](https://github.com/jeffersongoncalves/deps-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/deps-rust/total?style=flat-square) | — |
 | [**filakit-rust**](https://github.com/jeffersongoncalves/filakit-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filakit-rust/total?style=flat-square) | ⭐ 1 |
 | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 1 |
 | [**kv-rust**](https://github.com/jeffersongoncalves/kv-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/kv-rust/total?style=flat-square) | — |
