@@ -4,12 +4,13 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**2** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**3** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 1 |
 | [**pdf-merge-rust**](https://github.com/jeffersongoncalves/pdf-merge-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/pdf-merge-rust/total?style=flat-square) | — |
+| [**svg2png-rust**](https://github.com/jeffersongoncalves/svg2png-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/svg2png-rust/total?style=flat-square) | — |
 
 ---
 
