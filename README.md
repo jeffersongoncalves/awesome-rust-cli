@@ -4,17 +4,18 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**7** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**8** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**filakit-rust**](https://github.com/jeffersongoncalves/filakit-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filakit-rust/total?style=flat-square) | — |
+| [**banners-rust**](https://github.com/jeffersongoncalves/banners-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/banners-rust/total?style=flat-square) | — |
+| [**filakit-rust**](https://github.com/jeffersongoncalves/filakit-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filakit-rust/total?style=flat-square) | ⭐ 1 |
 | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 1 |
-| [**laravel-package-rust**](https://github.com/jeffersongoncalves/laravel-package-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/laravel-package-rust/total?style=flat-square) | — |
-| [**obsidian-notes-rust**](https://github.com/jeffersongoncalves/obsidian-notes-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/obsidian-notes-rust/total?style=flat-square) | — |
-| [**pdf-merge-rust**](https://github.com/jeffersongoncalves/pdf-merge-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/pdf-merge-rust/total?style=flat-square) | — |
-| [**plump-rust**](https://github.com/jeffersongoncalves/plump-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/plump-rust/total?style=flat-square) | — |
-| [**svg2png-rust**](https://github.com/jeffersongoncalves/svg2png-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/svg2png-rust/total?style=flat-square) | — |
+| [**laravel-package-rust**](https://github.com/jeffersongoncalves/laravel-package-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/laravel-package-rust/total?style=flat-square) | ⭐ 1 |
+| [**obsidian-notes-rust**](https://github.com/jeffersongoncalves/obsidian-notes-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/obsidian-notes-rust/total?style=flat-square) | ⭐ 1 |
+| [**pdf-merge-rust**](https://github.com/jeffersongoncalves/pdf-merge-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/pdf-merge-rust/total?style=flat-square) | ⭐ 1 |
+| [**plump-rust**](https://github.com/jeffersongoncalves/plump-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/plump-rust/total?style=flat-square) | ⭐ 1 |
+| [**svg2png-rust**](https://github.com/jeffersongoncalves/svg2png-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/svg2png-rust/total?style=flat-square) | ⭐ 1 |
 
 ---
 
