@@ -4,7 +4,7 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**17** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**18** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
@@ -15,6 +15,7 @@
 | [**deps-rust**](https://github.com/jeffersongoncalves/deps-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/deps-rust/total?style=flat-square) | ⭐ 1 |
 | [**filakit-rust**](https://github.com/jeffersongoncalves/filakit-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filakit-rust/total?style=flat-square) | ⭐ 1 |
 | [**filament-plugin-rust**](https://github.com/jeffersongoncalves/filament-plugin-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filament-plugin-rust/total?style=flat-square) | — |
+| [**jira-rust**](https://github.com/jeffersongoncalves/jira-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jira-rust/total?style=flat-square) | — |
 | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 1 |
 | [**kv-rust**](https://github.com/jeffersongoncalves/kv-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/kv-rust/total?style=flat-square) | ⭐ 1 |
 | [**laravel-package-rust**](https://github.com/jeffersongoncalves/laravel-package-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/laravel-package-rust/total?style=flat-square) | ⭐ 1 |
