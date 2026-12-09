@@ -26,11 +26,11 @@
 | [**pdf-merge-rust**](https://github.com/jeffersongoncalves/pdf-merge-rust) | `0.1.1` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/pdf-merge-rust/total?style=flat-square) | ⭐ 1 |
 | [**peek-rust**](https://github.com/jeffersongoncalves/peek-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/peek-rust/total?style=flat-square) | ⭐ 1 |
 | [**plump-rust**](https://github.com/jeffersongoncalves/plump-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/plump-rust/total?style=flat-square) | ⭐ 1 |
-| [**repos-rust**](https://github.com/jeffersongoncalves/repos-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/repos-rust/total?style=flat-square) | — |
-| [**screentest-rust**](https://github.com/jeffersongoncalves/screentest-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/screentest-rust/total?style=flat-square) | — |
-| [**secure-lock-rust**](https://github.com/jeffersongoncalves/secure-lock-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/secure-lock-rust/total?style=flat-square) | — |
+| [**repos-rust**](https://github.com/jeffersongoncalves/repos-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/repos-rust/total?style=flat-square) | ⭐ 0 |
+| [**screentest-rust**](https://github.com/jeffersongoncalves/screentest-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/screentest-rust/total?style=flat-square) | ⭐ 0 |
+| [**secure-lock-rust**](https://github.com/jeffersongoncalves/secure-lock-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/secure-lock-rust/total?style=flat-square) | ⭐ 0 |
 | [**svg2png-rust**](https://github.com/jeffersongoncalves/svg2png-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/svg2png-rust/total?style=flat-square) | ⭐ 1 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-08. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-09. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
