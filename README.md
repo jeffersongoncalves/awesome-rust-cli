@@ -11,7 +11,7 @@
 | [**banners-rust**](https://github.com/jeffersongoncalves/banners-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/banners-rust/total?style=flat-square) | ⭐ 1 |
 | [**bb-rust**](https://github.com/jeffersongoncalves/bb-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/bb-rust/total?style=flat-square) | ⭐ 1 |
 | [**context7-rust**](https://github.com/jeffersongoncalves/context7-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/context7-rust/total?style=flat-square) | ⭐ 1 |
-| [**db-rust**](https://github.com/jeffersongoncalves/db-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/db-rust/total?style=flat-square) | ⭐ 1 |
+| [**db-rust**](https://github.com/jeffersongoncalves/db-rust) | `0.2.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/db-rust/total?style=flat-square) | ⭐ 1 |
 | [**deps-rust**](https://github.com/jeffersongoncalves/deps-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/deps-rust/total?style=flat-square) | ⭐ 1 |
 | [**filakit-rust**](https://github.com/jeffersongoncalves/filakit-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filakit-rust/total?style=flat-square) | ⭐ 1 |
 | [**filament-plugin-rust**](https://github.com/jeffersongoncalves/filament-plugin-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filament-plugin-rust/total?style=flat-square) | ⭐ 1 |
@@ -33,4 +33,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-11. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-12. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
