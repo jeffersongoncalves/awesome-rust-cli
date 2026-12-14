@@ -4,12 +4,13 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**22** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**23** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**banners-rust**](https://github.com/jeffersongoncalves/banners-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/banners-rust/total?style=flat-square) | ⭐ 1 |
 | [**bb-rust**](https://github.com/jeffersongoncalves/bb-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/bb-rust/total?style=flat-square) | ⭐ 1 |
+| [**clickup-rust**](https://github.com/jeffersongoncalves/clickup-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/clickup-rust/total?style=flat-square) | — |
 | [**context7-rust**](https://github.com/jeffersongoncalves/context7-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/context7-rust/total?style=flat-square) | ⭐ 1 |
 | [**db-rust**](https://github.com/jeffersongoncalves/db-rust) | `0.2.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/db-rust/total?style=flat-square) | ⭐ 1 |
 | [**deps-rust**](https://github.com/jeffersongoncalves/deps-rust) | `0.1.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/deps-rust/total?style=flat-square) | ⭐ 1 |
@@ -33,4 +34,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-13. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-14. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
