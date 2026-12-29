@@ -4,12 +4,13 @@
 
 > Command-line tools built in **Rust**, shipped as native binaries on GitHub Releases.
 
-**23** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**24** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**banners-rust**](https://github.com/jeffersongoncalves/banners-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/banners-rust/total?style=flat-square) | ⭐ 1 |
 | [**bb-rust**](https://github.com/jeffersongoncalves/bb-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/bb-rust/total?style=flat-square) | ⭐ 1 |
+| [**cg-rust**](https://github.com/jeffersongoncalves/cg-rust) | — | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/cg-rust/total?style=flat-square) | — |
 | [**clickup-rust**](https://github.com/jeffersongoncalves/clickup-rust) | `0.1.5` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/clickup-rust/total?style=flat-square) | ⭐ 3 |
 | [**context7-rust**](https://github.com/jeffersongoncalves/context7-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/context7-rust/total?style=flat-square) | ⭐ 1 |
 | [**db-rust**](https://github.com/jeffersongoncalves/db-rust) | `0.2.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/db-rust/total?style=flat-square) | ⭐ 1 |
