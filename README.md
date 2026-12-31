@@ -9,7 +9,7 @@
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**banners-rust**](https://github.com/jeffersongoncalves/banners-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/banners-rust/total?style=flat-square) | ⭐ 1 |
-| [**bb-rust**](https://github.com/jeffersongoncalves/bb-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/bb-rust/total?style=flat-square) | ⭐ 1 |
+| [**bb-rust**](https://github.com/jeffersongoncalves/bb-rust) | `0.3.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/bb-rust/total?style=flat-square) | ⭐ 1 |
 | [**cg-rust**](https://github.com/jeffersongoncalves/cg-rust) | `0.2.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/cg-rust/total?style=flat-square) | ⭐ 1 |
 | [**clickup-rust**](https://github.com/jeffersongoncalves/clickup-rust) | `0.1.6` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/clickup-rust/total?style=flat-square) | ⭐ 3 |
 | [**context7-rust**](https://github.com/jeffersongoncalves/context7-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/context7-rust/total?style=flat-square) | ⭐ 1 |
@@ -18,7 +18,7 @@
 | [**filakit-rust**](https://github.com/jeffersongoncalves/filakit-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filakit-rust/total?style=flat-square) | ⭐ 1 |
 | [**filament-plugin-rust**](https://github.com/jeffersongoncalves/filament-plugin-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/filament-plugin-rust/total?style=flat-square) | ⭐ 1 |
 | [**git-worktree-rust**](https://github.com/jeffersongoncalves/git-worktree-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/git-worktree-rust/total?style=flat-square) | ⭐ 1 |
-| [**jira-rust**](https://github.com/jeffersongoncalves/jira-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jira-rust/total?style=flat-square) | ⭐ 1 |
+| [**jira-rust**](https://github.com/jeffersongoncalves/jira-rust) | `0.3.0` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jira-rust/total?style=flat-square) | ⭐ 1 |
 | [**jq-rust**](https://github.com/jeffersongoncalves/jq-rust) | `0.1.3` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/jq-rust/total?style=flat-square) | ⭐ 3 |
 | [**kv-rust**](https://github.com/jeffersongoncalves/kv-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/kv-rust/total?style=flat-square) | ⭐ 1 |
 | [**laravel-package-rust**](https://github.com/jeffersongoncalves/laravel-package-rust) | `0.1.2` | ![Downloads](https://img.shields.io/github/downloads/jeffersongoncalves/laravel-package-rust/total?style=flat-square) | ⭐ 1 |
@@ -35,4 +35,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-30. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-31. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
